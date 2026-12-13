@@ -5,5 +5,5 @@ int main(){
     cout<<"enter two numbers:";
     cin>>a>>b;
     cout<<"sum is:"<<a+b;
-    return 0;
+    return 0;  //rechchecking 
 }
